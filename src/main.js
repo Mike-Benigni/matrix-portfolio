@@ -13,7 +13,7 @@ document.querySelector('#app').innerHTML = `
       <ul class="nav-links" id="nav-links">
         <li><a href="#services" class="nav-link">Servizi</a></li>
         <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-        <li><a href="#why" class="nav-link">Perch&eacute; Me</a></li>
+        <li><a href="#pricing" class="nav-link">Prezzi</a></li>
         <li><a href="#process" class="nav-link">Processo</a></li>
         <li><a href="#testimonials" class="nav-link">Recensioni</a></li>
         <li><a href="#contact" class="nav-link btn-nav">Contattami</a></li>
@@ -25,7 +25,7 @@ document.querySelector('#app').innerHTML = `
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        Disponibile per nuovi progetti
+        AI-Assisted Development &mdash; Risultati Premium
       </div>
       <h1 class="hero-title">
         Costruisco Siti Web<br>
@@ -309,6 +309,84 @@ document.querySelector('#app').innerHTML = `
             </div>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// prezzi</span>
+        <h2>Investimento Chiaro, Zero Sorprese</h2>
+        <p>Costruisco siti con l&rsquo;ausilio dell&rsquo;intelligenza artificiale: qualit&agrave; premium, tempi ridotti, prezzi onesti.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card reveal">
+          <div class="pricing-tag">Sito Vetrina</div>
+          <div class="pricing-price">
+            <span class="price-amount">&euro;500</span>
+            <span class="price-note">prezzo fisso</span>
+          </div>
+          <div class="pricing-delivery">&#128337; Consegna entro 2 settimane</div>
+          <ul class="pricing-features">
+            <li>&#10003; Design personalizzato</li>
+            <li>&#10003; Fino a 5 pagine</li>
+            <li>&#10003; Responsivo mobile</li>
+            <li>&#10003; Contatti base (email / WhatsApp)</li>
+            <li>&#10003; SEO on-page essenziale</li>
+            <li>&#10003; Hosting &amp; dominio esclusi</li>
+            <li class="feature-no">&#10005; Form di contatto</li>
+            <li class="feature-no">&#10005; Database / Area riservata</li>
+          </ul>
+          <a href="#contact" class="btn-secondary btn-full">Inizia il Progetto</a>
+        </div>
+
+        <div class="pricing-card pricing-featured reveal">
+          <div class="pricing-badge">Pi&ugrave; Richiesto</div>
+          <div class="pricing-tag">Sito Professionale</div>
+          <div class="pricing-price">
+            <span class="price-amount">da &euro;1.200</span>
+            <span class="price-note">in base alla complessit&agrave;</span>
+          </div>
+          <div class="pricing-delivery">&#128337; Tempi concordati in fase di brief</div>
+          <ul class="pricing-features">
+            <li>&#10003; Tutto del piano Vetrina</li>
+            <li>&#10003; Form di contatto / preventivo</li>
+            <li>&#10003; Database e area riservata</li>
+            <li>&#10003; E-commerce o prenotazioni</li>
+            <li>&#10003; SEO tecnico avanzato</li>
+            <li>&#10003; Integrazione Google Analytics</li>
+            <li>&#10003; Pagine illimitate</li>
+            <li>&#10003; Supporto 30 giorni post-lancio</li>
+          </ul>
+          <a href="#contact" class="btn-primary btn-full">Richiedi Preventivo</a>
+        </div>
+
+        <div class="pricing-card reveal">
+          <div class="pricing-tag">Manutenzione Annuale</div>
+          <div class="pricing-price">
+            <span class="price-amount">&euro;600</span>
+            <span class="price-note">all&rsquo;anno</span>
+          </div>
+          <div class="pricing-delivery">&#128337; Rinnovo annuale</div>
+          <ul class="pricing-features">
+            <li>&#10003; Aggiornamenti tecnici</li>
+            <li>&#10003; Backup mensili</li>
+            <li>&#10003; Monitoraggio uptime</li>
+            <li>&#10003; Piccole modifiche ai testi</li>
+            <li>&#10003; Supporto via WhatsApp</li>
+            <li>&#10003; Report performance trimestrale</li>
+            <li class="feature-no">&#10005; Nuove sezioni o funzionalit&agrave;</li>
+            <li class="feature-no">&#10005; Redesign</li>
+          </ul>
+          <a href="#contact" class="btn-secondary btn-full">Attiva la Manutenzione</a>
+        </div>
+
+      </div>
+      <div class="pricing-note reveal">
+        <span class="pricing-note-icon">&#129504;</span>
+        <p>Utilizzo l&rsquo;intelligenza artificiale come strumento professionale per accelerare i tempi e abbassare i costi &mdash; mantenendo il controllo creativo e tecnico su ogni progetto. Il risultato finale &egrave; sempre revisionato, testato e personalizzato per te.</p>
       </div>
     </div>
   </section>

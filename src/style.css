@@ -810,6 +810,126 @@ button:focus-visible {
 .form-group select { cursor: pointer; }
 .form-group select option { background: #0a0a0a; color: var(--text-bright); }
 
+/* ─── PRICING ────────────────────────────────────────────────────────────── */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+  align-items: start;
+}
+
+.pricing-card {
+  border: 1px solid var(--green-border);
+  background: var(--bg-card);
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.pricing-card:hover {
+  border-color: var(--green);
+  box-shadow: var(--green-glow);
+}
+
+.pricing-featured {
+  border-color: var(--green);
+  box-shadow: var(--green-glow);
+  background: rgba(0, 255, 65, 0.05);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--green);
+  color: #000;
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  white-space: nowrap;
+}
+
+.pricing-tag {
+  font-family: var(--f-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.pricing-price {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.price-amount {
+  font-family: var(--f-heading);
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--green);
+  text-shadow: var(--green-glow);
+  line-height: 1;
+}
+.price-note {
+  font-family: var(--f-mono);
+  font-size: 0.75rem;
+  color: var(--text);
+  letter-spacing: 1px;
+}
+
+.pricing-delivery {
+  font-family: var(--f-mono);
+  font-size: 0.78rem;
+  color: var(--green-dim);
+  padding: 8px 12px;
+  border: 1px solid var(--green-border);
+  background: var(--green-subtle);
+}
+
+.pricing-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  margin-bottom: 8px;
+}
+.pricing-features li {
+  font-size: 0.88rem;
+  color: var(--text-bright);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pricing-features li.feature-no {
+  color: var(--text);
+  opacity: 0.45;
+}
+
+.pricing-note {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 24px 28px;
+  border: 1px solid var(--green-border);
+  background: var(--green-subtle);
+}
+.pricing-note-icon { font-size: 1.5rem; flex-shrink: 0; }
+.pricing-note p {
+  font-size: 0.9rem;
+  color: var(--text);
+  line-height: 1.75;
+  font-style: italic;
+}
+
 /* ─── FOOTER ─────────────────────────────────────────────────────────────── */
 .footer {
   background: var(--bg-alt);
@@ -871,6 +991,7 @@ button:focus-visible {
   .portfolio-grid    { grid-template-columns: repeat(2, 1fr); }
   .why-grid          { grid-template-columns: repeat(2, 1fr); }
   .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+  .pricing-grid      { grid-template-columns: 1fr; max-width: 480px; margin-inline: auto; }
   .contact-layout    { grid-template-columns: 1fr; gap: 48px; }
 }
 
